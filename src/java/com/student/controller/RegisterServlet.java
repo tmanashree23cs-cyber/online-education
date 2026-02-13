@@ -48,11 +48,11 @@ public class RegisterServlet extends HttpServlet {
 
             // ===== FALLBACK FOR LOCALHOST =====
             if (host == null || port == null || db == null || user == null || pass == null) {
-                host = "interchange.proxy.rlwy.net";
-                port = "10798";
+                host = "yamanote.proxy.rlwy.net";
+                port = "18276";
                 db   = "railway";     // 🔁 change if your local DB name is different
                 user = "root";
-                pass = "UgKckuTTDEZMGSDmPHIkAOmKrMfUvzsA";          // 🔁 change your local MySQL password
+                pass = "vCLPACKqVaHaxIFrRJUJsBtijCDpDifv";          // 🔁 change your local MySQL password
             }
 
             // ===== JDBC URL =====
